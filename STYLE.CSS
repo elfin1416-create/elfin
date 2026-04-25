@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#splash {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.logo-box {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* GREEN SQUARE */
+.bg-square {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #2ecc71; /* GREEN */
+  z-index: 1;
+  transform: scale(0); /* start hidden */
+}
+
+/* Logo on top */
+.logo {
+  width: 70%;
+  z-index: 2;
+}
